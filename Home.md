@@ -24,7 +24,7 @@ srv: open [
         probe request/action
         if request/action = "GET /" [
             response/content: read %index.html
-            response/length: length-of response/content
+            ; response/length: length-of response/content ;; done in build-header
         ]
         probe response
     ]
